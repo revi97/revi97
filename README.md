@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/revanth-avatar-circle.png" width="128" height="128" alt="Revanth H S" />
-
 # Revanth H S
 
 **Calm, offline-first software that respects your attention.**
