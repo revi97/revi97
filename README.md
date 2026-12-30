@@ -8,10 +8,34 @@
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-@revi97-1D1F21?style=flat-square&logo=github&logoColor=white)](https://github.com/revi97)
-[![Focus](https://img.shields.io/badge/Focus-Local--First%20%26%20Private-B85A33?style=flat-square)](#what-i-build-for)
-[![Stack](https://img.shields.io/badge/Stack-Rust%20%C2%B7%20Kotlin%20%C2%B7%20Compose-196B40?style=flat-square)](#tech-stack)
-[![Ethos](https://img.shields.io/badge/Zero-Ads%20%C2%B7%20Accounts%20%C2%B7%20Telemetry-55534E?style=flat-square)](#what-i-build-for)
+<a href="https://github.com/revi97">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/hero-github-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/hero-github-light.svg" />
+    <img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/hero-github-light.svg" alt="@revi97" />
+  </picture>
+</a>&nbsp;
+<a href="#what-i-build-for">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/hero-focus-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/hero-focus-light.svg" />
+    <img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/hero-focus-light.svg" alt="Local-First &amp; Private" />
+  </picture>
+</a>&nbsp;
+<a href="#tech-stack">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/hero-stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/hero-stack-light.svg" />
+    <img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/hero-stack-light.svg" alt="Rust · Kotlin · Compose" />
+  </picture>
+</a>&nbsp;
+<a href="#what-i-build-for">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/hero-zero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/hero-zero-light.svg" />
+    <img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/hero-zero-light.svg" alt="No Ads · Trackers · Logins" />
+  </picture>
+</a>
 
 </div>
 
@@ -42,23 +66,25 @@
 
 | Project | Platform | Stack | Latest | Ethos |
 | :--- | :--- | :--- | :---: | :--- |
-| [**Folio**](https://github.com/revi97/folio) | macOS · Windows · Linux | Rust · `egui` · `libmpv` · SQLite `FTS5` | [`v0.1.10`](https://github.com/revi97/folio/releases/latest) | Local-only media player &amp; library |
-| [**Tally**](https://github.com/revi97/tally) | Android 8.0+ | Kotlin · Jetpack Compose · Room | [`v1.1.0`](https://github.com/revi97/tally/releases/latest) | Calm offline-first spend tracker |
-| [**SmallSet**](https://github.com/revi97/SmallSet) | Android 8.0+ | Kotlin · Compose · Room · Hilt | [`v1.0.0`](https://github.com/revi97/SmallSet/releases/latest) | ADHD-friendly workout tracker |
+| <a href="#folio"><b>Folio</b></a> | macOS · Windows · Linux | Rust · `egui` · `libmpv` · SQLite `FTS5` | <a href="https://github.com/revi97/folio/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/ver-folio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/ver-folio-light.svg" /><img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/ver-folio-light.svg" alt="v0.1.10" align="absmiddle" /></picture></a> | Local-only media player &amp; library |
+| <a href="#tally"><b>Tally</b></a> | Android 8.0+ | Kotlin · Jetpack Compose · Room | <a href="https://github.com/revi97/tally/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/ver-tally-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/ver-tally-light.svg" /><img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/ver-tally-light.svg" alt="v1.1.0" align="absmiddle" /></picture></a> | Calm offline-first spend tracker |
+| <a href="#smallset"><b>SmallSet</b></a> | Android 8.0+ | Kotlin · Compose · Room · Hilt | <a href="https://github.com/revi97/SmallSet/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/ver-smallset-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/ver-smallset-light.svg" /><img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/ver-smallset-light.svg" alt="v1.0.0" align="absmiddle" /></picture></a> | ADHD-friendly workout tracker |
 
 ---
 
-### <img src="https://raw.githubusercontent.com/revi97/folio/main/packaging/icons/folio-256.png" width="24" align="absmiddle" alt="Folio icon" /> &nbsp;[Folio](https://github.com/revi97/folio)
+### <img src="https://raw.githubusercontent.com/revi97/folio/main/packaging/icons/folio-256.png" width="24" align="absmiddle" alt="Folio icon" /> &nbsp;Folio
 
 > **A fast, local-only media player &amp; library for macOS, Windows, and Linux.**
 
-[![Release](https://img.shields.io/badge/Release-v0.1.10-B85A33?style=flat-square)](https://github.com/revi97/folio/releases/latest)
-[![Platform](https://img.shields.io/badge/macOS%20%7C%20Windows%20%7C%20Linux-55534E?style=flat-square)](https://github.com/revi97/folio/releases/latest)
-[![Rust](https://img.shields.io/badge/Rust-egui%20%C2%B7%20libmpv%20%C2%B7%20FTS5-1D1F21?style=flat-square&logo=rust&logoColor=white)](https://github.com/revi97/folio)
-[![License](https://img.shields.io/badge/License-GPL--3.0--or--later-55534E?style=flat-square)](https://github.com/revi97/folio/blob/main/LICENSE)
+[![Release](https://img.shields.io/badge/Release-v0.1.10-B85A33?style=flat)](https://github.com/revi97/folio/releases/latest)
+[![Platform](https://img.shields.io/badge/macOS%20%7C%20Windows%20%7C%20Linux-55534E?style=flat)](https://github.com/revi97/folio/releases/latest)
+[![Rust](https://img.shields.io/badge/Rust-egui%20%C2%B7%20libmpv%20%C2%B7%20FTS5-1D1F21?style=flat&logo=rust&logoColor=white)](https://github.com/revi97/folio)
+[![License](https://img.shields.io/badge/License-GPL--3.0--or--later-55534E?style=flat)](https://github.com/revi97/folio/blob/main/LICENSE)
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/revi97/folio/main/docs/images/folio-preview.gif" width="100%" alt="Folio live preview" />
+  <a href="https://github.com/revi97/folio">
+    <img src="https://raw.githubusercontent.com/revi97/folio/main/docs/images/folio-preview.gif" width="100%" alt="Folio live preview" />
+  </a>
 </div>
 
 <br/>
@@ -95,18 +121,29 @@
 brew tap revi97/folio && brew install --cask --no-quarantine folio
 ```
 
-[**View Repository →**](https://github.com/revi97/folio) &nbsp;·&nbsp; [**Latest Release (DMG / Setup / DEB) →**](https://github.com/revi97/folio/releases/latest)
+<p>
+  <a href="https://github.com/revi97/folio/releases/latest">
+    <img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/folio-download.svg" alt="Download Folio v0.1.10" />
+  </a>&nbsp;&nbsp;
+  <a href="https://github.com/revi97/folio">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/view-repo-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/view-repo-light.svg" />
+      <img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/view-repo-light.svg" alt="View Folio repository" />
+    </picture>
+  </a>
+</p>
 
 ---
 
-### [Tally](https://github.com/revi97/tally)
+### Tally
 
 > **A calm, offline-first Android spend tracker built around one question: *"How much have I spent?"***
 
-[![Release](https://img.shields.io/badge/Release-v1.1.0-196B40?style=flat-square)](https://github.com/revi97/tally/releases/latest)
-[![Platform](https://img.shields.io/badge/Android-8.0%2B%20(API%2026--36)-196B40?style=flat-square&logo=android&logoColor=white)](https://github.com/revi97/tally/releases/latest)
-[![Kotlin](https://img.shields.io/badge/Kotlin-Compose%20%C2%B7%20Room%20v6-1D1F21?style=flat-square&logo=kotlin&logoColor=white)](https://github.com/revi97/tally)
-[![License](https://img.shields.io/badge/License-MIT-55534E?style=flat-square)](https://github.com/revi97/tally/blob/main/LICENSE)
+[![Release](https://img.shields.io/badge/Release-v1.1.0-196B40?style=flat)](https://github.com/revi97/tally/releases/latest)
+[![Platform](https://img.shields.io/badge/Android-8.0%2B%20(API%2026--36)-196B40?style=flat&logo=android&logoColor=white)](https://github.com/revi97/tally/releases/latest)
+[![Kotlin](https://img.shields.io/badge/Kotlin-Compose%20%C2%B7%20Room%20v6-1D1F21?style=flat&logo=kotlin&logoColor=white)](https://github.com/revi97/tally)
+[![License](https://img.shields.io/badge/License-MIT-55534E?style=flat)](https://github.com/revi97/tally/blob/main/LICENSE)
 
 <table>
   <tr>
@@ -137,18 +174,29 @@ brew tap revi97/folio && brew install --cask --no-quarantine folio
 - **Opt-in offline auto-capture:** Parses incoming UPI, bank SMS, and card alerts **100% locally on-device** with deduplication — review and confirm drafts with a single tap.
 - **Dual currencies &amp; ownership:** Live cached FX conversion for offline entries, Excel-ready CSV export/import, quiet daily reminders, and salted SHA-256 PIN + biometric lock.
 
-[**View Repository →**](https://github.com/revi97/tally) &nbsp;·&nbsp; [**Download Signed APK →**](https://github.com/revi97/tally/releases/latest)
+<p>
+  <a href="https://github.com/revi97/tally/releases/latest">
+    <img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/tally-download.svg" alt="Download Tally Signed APK v1.1.0" />
+  </a>&nbsp;&nbsp;
+  <a href="https://github.com/revi97/tally">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/view-repo-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/view-repo-light.svg" />
+      <img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/view-repo-light.svg" alt="View Tally repository" />
+    </picture>
+  </a>
+</p>
 
 ---
 
-### [SmallSet](https://github.com/revi97/SmallSet)
+### SmallSet
 
 > **Lift one set at a time. Everything stays on your phone.**
 
-[![Release](https://img.shields.io/badge/Release-v1.0.0-B85A33?style=flat-square)](https://github.com/revi97/SmallSet/releases/latest)
-[![Platform](https://img.shields.io/badge/Android-8.0%2B%20(API%2026%2B)-196B40?style=flat-square&logo=android&logoColor=white)](https://github.com/revi97/SmallSet/releases/latest)
-[![Kotlin](https://img.shields.io/badge/Kotlin-Compose%20%C2%B7%20Room%20%C2%B7%20Hilt-1D1F21?style=flat-square&logo=kotlin&logoColor=white)](https://github.com/revi97/SmallSet)
-[![Offline](https://img.shields.io/badge/Permissions-No%20INTERNET-55534E?style=flat-square)](https://github.com/revi97/SmallSet)
+[![Release](https://img.shields.io/badge/Release-v1.0.0-B85A33?style=flat)](https://github.com/revi97/SmallSet/releases/latest)
+[![Platform](https://img.shields.io/badge/Android-8.0%2B%20(API%2026%2B)-196B40?style=flat&logo=android&logoColor=white)](https://github.com/revi97/SmallSet/releases/latest)
+[![Kotlin](https://img.shields.io/badge/Kotlin-Compose%20%C2%B7%20Room%20%C2%B7%20Hilt-1D1F21?style=flat&logo=kotlin&logoColor=white)](https://github.com/revi97/SmallSet)
+[![Offline](https://img.shields.io/badge/Permissions-No%20INTERNET-55534E?style=flat)](https://github.com/revi97/SmallSet)
 
 <table>
   <tr>
@@ -179,7 +227,18 @@ brew tap revi97/folio && brew install --cask --no-quarantine folio
 - **Built-in library &amp; timer:** 600+ exercises with alias search, custom entries, and movement demos (respects Reduce Motion), plus a reliable `AlarmManager` rest timer that survives screen-off and reboot.
 - **100% offline privacy:** No `INTERNET` permission, 5 calm themes (**Calm**, **Focus**, **Paper**, **Dusk**, **High contrast**), scalable text sizing, PIN/biometric lock with `FLAG_SECURE`, and local JSON backup.
 
-[**View Repository →**](https://github.com/revi97/SmallSet) &nbsp;·&nbsp; [**Download APK →**](https://github.com/revi97/SmallSet/releases/latest)
+<p>
+  <a href="https://github.com/revi97/SmallSet/releases/latest">
+    <img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/smallset-download.svg" alt="Download SmallSet APK v1.0.0" />
+  </a>&nbsp;&nbsp;
+  <a href="https://github.com/revi97/SmallSet">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/view-repo-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/view-repo-light.svg" />
+      <img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/view-repo-light.svg" alt="View SmallSet repository" />
+    </picture>
+  </a>
+</p>
 
 ---
 
@@ -187,13 +246,13 @@ brew tap revi97/folio && brew install --cask --no-quarantine folio
 
 <div align="center">
 
-![Rust](https://img.shields.io/badge/Rust-1D1F21?style=flat-square&logo=rust&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite%20%2F%20FTS5-55534E?style=flat-square&logo=sqlite&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-1D1F21?style=flat-square&logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-196B40?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Material 3](https://img.shields.io/badge/Material%203-B85A33?style=flat-square&logo=materialdesign&logoColor=white)
-![Android](https://img.shields.io/badge/Android%20%2F%20Room%20%2F%20Hilt-196B40?style=flat-square&logo=android&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-55534E?style=flat-square&logo=githubactions&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-1D1F21?style=flat&logo=rust&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite%20%2F%20FTS5-55534E?style=flat&logo=sqlite&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-1D1F21?style=flat&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-196B40?style=flat&logo=jetpackcompose&logoColor=white)
+![Material 3](https://img.shields.io/badge/Material%203-B85A33?style=flat&logo=materialdesign&logoColor=white)
+![Android](https://img.shields.io/badge/Android%20%2F%20Room%20%2F%20Hilt-196B40?style=flat&logo=android&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-55534E?style=flat&logo=githubactions&logoColor=white)
 
 </div>
 
@@ -205,8 +264,14 @@ brew tap revi97/folio && brew install --cask --no-quarantine folio
   <a href="https://github.com/revi97?tab=overview">
     <img src="https://ghchart.rshah.org/196B40/revi97" width="100%" alt="Revanth's GitHub contribution graph" />
   </a>
-  <br/>
-  <sub><a href="https://github.com/revi97?tab=overview">View contribution activity on GitHub →</a></sub>
+  <br/><br/>
+  <a href="https://github.com/revi97?tab=overview">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/activity-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/activity-light.svg" />
+      <img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/activity-light.svg" alt="View contribution activity on GitHub" />
+    </picture>
+  </a>
 </div>
 
 ---
@@ -215,8 +280,14 @@ brew tap revi97/folio && brew install --cask --no-quarantine folio
 
 <sub><i>Quiet software built to stay out of your way.</i></sub>
 
-<br/>
+<br/><br/>
 
-[![All Repositories](https://img.shields.io/badge/Explore%20All%20Repositories-1D1F21?style=flat-square&logo=github&logoColor=white)](https://github.com/revi97?tab=repositories)
+<a href="https://github.com/revi97?tab=repositories">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/explore-repos-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/explore-repos-light.svg" />
+    <img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/explore-repos-light.svg" alt="Explore all repositories" />
+  </picture>
+</a>
 
 </div>
