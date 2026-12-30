@@ -66,11 +66,11 @@
 
 ## Featured Projects
 
-| Project | Platform | Stack | Latest | Ethos |
+| Project | Platform | Stack | Release | Ethos |
 | :--- | :--- | :--- | :---: | :--- |
-| <a href="#folio"><b>Folio</b></a> | macOS · Windows · Linux | Rust · `egui` · `libmpv` · SQLite `FTS5` | <a href="https://github.com/revi97/folio/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/ver-folio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/ver-folio-light.svg" /><img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/ver-folio-light.svg" alt="v0.1.10" align="absmiddle" /></picture></a> | Local-only media player &amp; library |
-| <a href="#tally"><b>Tally</b></a> | Android 8.0+ | Kotlin · Jetpack Compose · Room | <a href="https://github.com/revi97/tally/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/ver-tally-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/ver-tally-light.svg" /><img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/ver-tally-light.svg" alt="v1.1.0" align="absmiddle" /></picture></a> | Calm offline-first spend tracker |
-| <a href="#smallset"><b>SmallSet</b></a> | Android 8.0+ | Kotlin · Compose · Room · Hilt | <a href="https://github.com/revi97/SmallSet/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/ver-smallset-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/ver-smallset-light.svg" /><img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/ver-smallset-light.svg" alt="v1.0.0" align="absmiddle" /></picture></a> | ADHD-friendly workout tracker |
+| <a href="#folio"><b>Folio</b></a> | macOS · Windows · Linux | Rust · `egui` · `libmpv` · SQLite `FTS5` | <a href="https://github.com/revi97/folio/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/latest-warm-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/latest-warm-light.svg" /><img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/latest-warm-light.svg" alt="Latest release" align="absmiddle" /></picture></a> | Local-only media player &amp; library |
+| <a href="#tally"><b>Tally</b></a> | Android 8.0+ | Kotlin · Jetpack Compose · Room | <a href="https://github.com/revi97/tally/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/latest-green-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/latest-green-light.svg" /><img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/latest-green-light.svg" alt="Latest release" align="absmiddle" /></picture></a> | Calm offline-first spend tracker |
+| <a href="#smallset"><b>SmallSet</b></a> | Android 8.0+ | Kotlin · Compose · Room · Hilt | <a href="https://github.com/revi97/SmallSet/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/latest-warm-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/latest-warm-light.svg" /><img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/latest-warm-light.svg" alt="Latest release" align="absmiddle" /></picture></a> | ADHD-friendly workout tracker |
 
 ---
 
@@ -78,7 +78,7 @@
 
 > **A fast, local-only media player &amp; library for macOS, Windows, and Linux.**
 
-[![Release](https://img.shields.io/badge/Release-v0.1.10-B85A33?style=flat)](https://github.com/revi97/folio/releases/latest)
+[![Release](https://img.shields.io/badge/Release-Latest-B85A33?style=flat)](https://github.com/revi97/folio/releases/latest)
 [![Platform](https://img.shields.io/badge/macOS%20%7C%20Windows%20%7C%20Linux-55534E?style=flat)](https://github.com/revi97/folio/releases/latest)
 [![Rust](https://img.shields.io/badge/Rust-egui%20%C2%B7%20libmpv%20%C2%B7%20FTS5-1D1F21?style=flat&logo=rust&logoColor=white)](https://github.com/revi97/folio)
 [![License](https://img.shields.io/badge/License-GPL--3.0--or--later-55534E?style=flat)](https://github.com/revi97/folio/blob/main/LICENSE)
@@ -125,7 +125,7 @@ brew tap revi97/folio && brew install --cask --no-quarantine folio
 
 <p>
   <a href="https://github.com/revi97/folio/releases/latest">
-    <img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/folio-download.svg" alt="Download Folio v0.1.10" />
+    <img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/folio-download.svg" alt="Download latest Folio release" />
   </a>&nbsp;&nbsp;
   <a href="https://github.com/revi97/folio">
     <picture>
@@ -142,7 +142,7 @@ brew tap revi97/folio && brew install --cask --no-quarantine folio
 
 > **A calm, offline-first Android spend tracker built around one question: *"How much have I spent?"***
 
-[![Release](https://img.shields.io/badge/Release-v1.1.0-196B40?style=flat)](https://github.com/revi97/tally/releases/latest)
+[![Release](https://img.shields.io/badge/Release-Latest-196B40?style=flat)](https://github.com/revi97/tally/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-8.0%2B%20(API%2026--36)-196B40?style=flat&logo=android&logoColor=white)](https://github.com/revi97/tally/releases/latest)
 [![Kotlin](https://img.shields.io/badge/Kotlin-Compose%20%C2%B7%20Room%20v6-1D1F21?style=flat&logo=kotlin&logoColor=white)](https://github.com/revi97/tally)
 [![License](https://img.shields.io/badge/License-MIT-55534E?style=flat)](https://github.com/revi97/tally/blob/main/LICENSE)
@@ -178,7 +178,7 @@ brew tap revi97/folio && brew install --cask --no-quarantine folio
 
 <p>
   <a href="https://github.com/revi97/tally/releases/latest">
-    <img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/tally-download.svg" alt="Download Tally Signed APK v1.1.0" />
+    <img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/tally-download.svg" alt="Download latest Tally Signed APK" />
   </a>&nbsp;&nbsp;
   <a href="https://github.com/revi97/tally">
     <picture>
@@ -195,7 +195,7 @@ brew tap revi97/folio && brew install --cask --no-quarantine folio
 
 > **Lift one set at a time. Everything stays on your phone.**
 
-[![Release](https://img.shields.io/badge/Release-v1.0.0-B85A33?style=flat)](https://github.com/revi97/SmallSet/releases/latest)
+[![Release](https://img.shields.io/badge/Release-Latest-B85A33?style=flat)](https://github.com/revi97/SmallSet/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-8.0%2B%20(API%2026%2B)-196B40?style=flat&logo=android&logoColor=white)](https://github.com/revi97/SmallSet/releases/latest)
 [![Kotlin](https://img.shields.io/badge/Kotlin-Compose%20%C2%B7%20Room%20%C2%B7%20Hilt-1D1F21?style=flat&logo=kotlin&logoColor=white)](https://github.com/revi97/SmallSet)
 [![Offline](https://img.shields.io/badge/Permissions-No%20INTERNET-55534E?style=flat)](https://github.com/revi97/SmallSet)
@@ -231,7 +231,7 @@ brew tap revi97/folio && brew install --cask --no-quarantine folio
 
 <p>
   <a href="https://github.com/revi97/SmallSet/releases/latest">
-    <img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/smallset-download.svg" alt="Download SmallSet APK v1.0.0" />
+    <img src="https://raw.githubusercontent.com/revi97/revi97/main/assets/buttons/smallset-download.svg" alt="Download latest SmallSet APK" />
   </a>&nbsp;&nbsp;
   <a href="https://github.com/revi97/SmallSet">
     <picture>
