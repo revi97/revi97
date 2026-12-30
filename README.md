@@ -199,6 +199,18 @@ brew tap revi97/folio && brew install --cask --no-quarantine folio
 
 ---
 
+## Contributions
+
+<div align="center">
+  <a href="https://github.com/revi97?tab=overview">
+    <img src="https://ghchart.rshah.org/196B40/revi97" width="100%" alt="Revanth's GitHub contribution graph" />
+  </a>
+  <br/>
+  <sub><a href="https://github.com/revi97?tab=overview">View contribution activity on GitHub →</a></sub>
+</div>
+
+---
+
 <div align="center">
 
 <sub><i>Quiet software built to stay out of your way.</i></sub>
